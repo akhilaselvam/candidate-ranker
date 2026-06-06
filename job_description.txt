@@ -1,0 +1,8 @@
+python -c "
+import docx
+doc = docx.Document('data/job_description.docx')
+text = '\n'.join([p.text for p in doc.paragraphs])
+open('data/job_description.txt','w',encoding='utf-8').write(text)
+print('Done! JD saved.')
+print(text[:500])
+"
