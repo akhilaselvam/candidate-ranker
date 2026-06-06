@@ -1,0 +1,6 @@
+data/candidates.jsonl
+data/candidate_embeddings.pkl
+data/sample_candidates.json
+__pycache__/
+*.pyc
+.env
